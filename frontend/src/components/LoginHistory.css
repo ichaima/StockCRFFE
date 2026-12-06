@@ -1,0 +1,63 @@
+.login-history-container {
+    padding: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+    font-family: Arial, sans-serif;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+}
+
+.login-history-title {
+    text-align: center;
+    color: #5784BA; /* Change to one of your pastel colors */
+    font-size: 24px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.date-input {
+    display: block;
+    margin: 0 auto 20px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    width: 100%;
+    max-width: 300px;
+}
+
+.no-data-message {
+    text-align: center;
+    font-size: 18px;
+    color: #888;
+}
+
+.table-container {
+    overflow-x: auto; /* Add horizontal scrolling if needed */
+}
+
+.login-history-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.login-history-table th, .login-history-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+}
+
+.login-history-table th {
+    background-color: #F7F6CF; /* Change to one of your pastel colors */
+    text-align: center;
+    font-weight: bold;
+}
+
+.login-history-table td {
+    text-align: center;
+    color: #333;
+}
+
+.login-history-table tr:nth-child(even) {
+    background-color: #F4CFDF; /* Change to one of your pastel colors */
+}

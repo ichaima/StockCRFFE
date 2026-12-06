@@ -1,0 +1,79 @@
+.alerts-container {
+    padding: 20px;
+    background-color: #f7f6cf; /* Couleur pastel douce pour le fond */
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.alerts-header {
+    display: flex;
+    justify-content: center; /* Centre le titre horizontalement */
+    margin-bottom: 20px;
+}
+
+.alerts-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #5784ba; /* Couleur bleue pastel pour le titre */
+    margin: 0; /* Supprimer les marges par défaut */
+    transition: color 0.3s ease;
+}
+
+.alerts-title:hover {
+    color: #366aed; /* Changement de couleur au survol */
+}
+
+.alerts-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff; /* Fond blanc pour la table */
+    border-radius: 8px;
+    overflow: hidden; /* Pour les coins arrondis */
+}
+
+.alerts-table th,
+.alerts-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.alerts-table th {
+    background-color: #f4cfdf; /* Couleur pastel douce pour les en-têtes */
+    font-weight: 700;
+}
+
+.alerts-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.alerts-table tr:hover {
+    background-color: #e6f7ff; /* Couleur de survol plus claire */
+}
+
+.alerts-table .expired {
+    background-color: #fdd;
+    color: #d9534f; /* Rouge pour les éléments expirés */
+}
+
+.alerts-table .near-expiry {
+    background-color: #fff3cd; /* Jaune pâle pour les éléments proches de l'expiration */
+    color: #f0ad4e; /* Jaune pour le texte */
+}
+
+.alerts-table td {
+    font-size: 16px;
+    font-family: 'Montserrat', sans-serif;
+    color: #333; /* Couleur du texte pour une meilleure lisibilité */
+}
+
+.alerts-table th {
+    font-size: 18px;
+    color: #ffffff; /* Couleur blanche pour le texte des en-têtes */
+}
+
+.alerts-table .expired td,
+.alerts-table .near-expiry td {
+    font-weight: 600;
+}

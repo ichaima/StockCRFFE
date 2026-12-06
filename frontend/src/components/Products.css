@@ -1,0 +1,183 @@
+/* Style général de la section Produits */
+.products-container {
+    padding: 20px;
+    background-color: #F9F9F9; /* Light Gray */
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Style de l'en-tête */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.table-title {
+    font-size: 24px;
+    color: #333;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.search-input {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-left: auto;
+    width: 200px; /* Ajuster la largeur selon vos besoins */
+}
+
+/* Style du tableau */
+.products-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.products-table th,
+.products-table td {
+    padding: 15px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.products-table th {
+    background-color: #B6D8F2; /* Light Blue */
+    color: #333;
+    font-weight: bold;
+}
+
+.products-table td {
+    background-color: #F9F9F9; /* Light Gray */
+}
+
+.products-table tr:nth-child(even) {
+    background-color: #F4CFDF; /* Pale Pink */
+}
+
+.products-table tr:hover {
+    background-color: #F7F6CF; /* Pale Yellow */
+}
+
+/* Style du formulaire d'ajout de produit */
+.add-product-form input,
+.add-product-form button {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    margin: 5px 0;
+    font-size: 16px;
+    width: calc(100% - 22px); /* Ajuster pour padding et border */
+}
+
+.add-product-form input {
+    background-color: #fff;
+}
+
+.add-product-form button {
+    background-color: #9AC8EB; /* Pastel Blue */
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.add-product-form button:hover {
+    background-color: #5784BA; /* Medium Blue */
+}
+
+/* Style des boutons d'action et d'édition */
+.action-button,
+.save-button,
+.edit-button,
+.pagination-controls button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.action-button {
+    background-color: #B6D8F2; /* Light Blue */
+    color: #fff;
+}
+
+.save-button {
+    background-color: #9AC8EB; /* Pastel Blue */
+    color: #fff;
+}
+
+.edit-button {
+    background-color: #F4CFDF; /* Pale Pink */
+    color: #fff;
+}
+
+.pagination-controls button {
+    background-color: #F7F6CF; /* Pale Yellow */
+    color: #333;
+}
+
+.action-button:hover,
+.save-button:hover,
+.edit-button:hover,
+.pagination-controls button:hover {
+    background-color: #5784BA; /* Medium Blue */
+    color: #fff;
+    transform: scale(1.05); /* Agrandir légèrement le bouton au survol */
+}
+
+.action-button:disabled,
+.save-button:disabled,
+.edit-button:disabled,
+.pagination-controls button:disabled {
+    background-color: #E0E0E0; /* Light Gray */
+    cursor: not-allowed;
+}
+
+/* Style des contrôles de mode édition et de pagination */
+.edit-mode-controls,
+.edit-mode-toggle,
+.pagination-controls {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.edit-mode-controls button,
+.edit-mode-toggle button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    background-color: #F4CFDF; /* Pale Pink */
+    color: #fff;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.edit-mode-controls button:hover,
+.edit-mode-toggle button:hover {
+    background-color: #5784BA; /* Medium Blue */
+    transform: scale(1.05); /* Agrandir légèrement le bouton au survol */
+}
+
+.pagination-controls button {
+    background-color: #B6D8F2; /* Light Blue */
+    color: #333;
+}
+
+.pagination-controls button:hover {
+    background-color: #5784BA; /* Medium Blue */
+    color: #fff;
+}
+
+

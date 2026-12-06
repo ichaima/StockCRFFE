@@ -1,0 +1,74 @@
+.carnet-form {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.carnet-form h1 {
+    text-align: center;
+    font-size: 28px;
+    color: #5784BA;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.carnet-form h2 {
+    font-size: 22px;
+    color: #5784BA;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #5784BA;
+    padding-bottom: 5px;
+}
+
+.carnet-form .form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.carnet-form .form-group label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.carnet-form .form-group input {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.carnet-form .form-group input:focus {
+    border-color: #5784BA;
+    box-shadow: 0 0 5px rgba(87, 132, 186, 0.5);
+    outline: none;
+}
+
+.carnet-form button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    background-color: #5784BA;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.carnet-form button:hover {
+    background-color: #4a6d9b;
+    transform: scale(1.02);
+}
+
+.carnet-form button:active {
+    transform: scale(0.98);
+}
